@@ -1,0 +1,14 @@
+name: MyTpPlugin
+version: 1.0
+main: com.xq.plugin.MyTpPlugin   # 这里改成你的主类全路径
+api-version: 1.21.11
+commands:
+  tpworld:
+    description: 传送到指定世界
+    usage: /tpworld <世界名>
+  overworld:
+    description: 传送到主世界
+  nether:
+    description: 传送到下界
+  end:
+    description: 传送到末地
